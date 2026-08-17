@@ -1,0 +1,197 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Courses Management</title>
+
+    <link rel="stylesheet" href="css/admin.css">
+
+</head>
+
+<body>
+
+
+<aside class="sidebar">
+
+    <h2>SRMIST</h2>
+
+    <p class="admin-text">
+        Admin Panel
+    </p>
+
+    <a href="admin.html">
+        Dashboard
+    </a>
+
+    <a href="announcements.html">
+        Announcements
+    </a>
+
+    <a href="faculty.html">
+        Faculty
+    </a>
+
+    <a href="courses.html" class="active">
+        Courses
+    </a>
+
+    <a href="gallery.html">
+        Gallery
+    </a>
+
+    <a href="index.html">
+        Website
+    </a>
+
+</aside>
+
+
+<main class="main">
+
+
+<header class="topbar">
+
+    <h1>Courses Management</h1>
+
+    <a
+        href="admin.html"
+        class="manage-btn">
+
+        ? Back
+
+    </a>
+
+</header>
+
+
+<div class="manage-card">
+
+    <h2>Add Course</h2>
+
+
+    <input
+        type="text"
+        id="courseName"
+        placeholder="Course Name">
+
+
+    <input
+        type="text"
+        id="courseCode"
+        placeholder="Course Code">
+
+
+    <input
+        type="text"
+        id="department"
+        placeholder="Department">
+
+
+    <button
+        class="manage-btn"
+        onclick="addCourse()">
+
+        Add Course
+
+    </button>
+
+</div>
+
+
+<br>
+
+
+<div class="manage-card">
+
+    <h2>Course List</h2>
+
+    <div id="courseList"></div>
+
+</div>
+
+
+</main>
+
+
+<script>
+
+function addCourse() {
+
+    let name =
+        document.getElementById("courseName").value;
+
+    let code =
+        document.getElementById("courseCode").value;
+
+    let department =
+        document.getElementById("department").value;
+
+
+    if (
+        name === "" ||
+        code === "" ||
+        department === ""
+    ) {
+
+        alert("Please fill all details");
+
+        return;
+
+    }
+
+
+    let list =
+        document.getElementById("courseList");
+
+
+    let div =
+        document.createElement("div");
+
+
+    div.style.padding = "15px";
+
+    div.style.marginTop = "10px";
+
+    div.style.background = "#f5f3f8";
+
+    div.style.borderRadius = "8px";
+
+
+    div.innerHTML = `
+
+        <strong>${name}</strong>
+
+        <br>
+
+        Course Code: ${code}
+
+        <br>
+
+        Department: ${department}
+
+    `;
+
+
+    list.appendChild(div);
+
+
+    document.getElementById("courseName").value = "";
+
+    document.getElementById("courseCode").value = "";
+
+    document.getElementById("department").value = "";
+
+}
+
+</script>
+
+
+</body>
+</html>

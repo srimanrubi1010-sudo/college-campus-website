@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Faculty Management</title>
+    <link rel="stylesheet" href="css/admin.css">
+</head>
+
+<body>
+
+<aside class="sidebar">
+    <h2>SRMIST</h2>
+    <p class="admin-text">Admin Panel</p>
+
+    <a href="admin.html">Dashboard</a>
+    <a href="announcements.html">Announcements</a>
+    <a href="faculty.html" class="active">Faculty</a>
+    <a href="courses.html">Courses</a>
+    <a href="gallery.html">Gallery</a>
+    <a href="index.html">Website</a>
+</aside>
+
+<main class="main">
+
+    <header class="topbar">
+        <h1>Faculty Management</h1>
+        <a href="admin.html" class="manage-btn">? Back</a>
+    </header>
+
+    <div class="manage-card">
+
+        <h2>Add Faculty</h2>
+
+        <input type="text" id="name" placeholder="Faculty Name">
+
+        <input type="text" id="department" placeholder="Department">
+
+        <input type="text" id="designation" placeholder="Designation">
+
+        <button class="manage-btn" onclick="addFaculty()">
+            Add Faculty
+        </button>
+
+    </div>
+
+    <br>
+
+    <div class="manage-card">
+
+        <h2>Faculty List</h2>
+
+        <div id="facultyList"></div>
+
+    </div>
+
+</main>
+
+<script>
+
+function addFaculty() {
+
+    let name = document.getElementById("name").value;
+    let department = document.getElementById("department").value;
+    let designation = document.getElementById("designation").value;
+
+    if (name === "" || department === "" || designation === "") {
+        alert("Please fill all details");
+        return;
+    }
+
+    let list = document.getElementById("facultyList");
+
+    let div = document.createElement("div");
+
+    div.style.padding = "15px";
+    div.style.marginTop = "10px";
+    div.style.background = "#f5f3f8";
+    div.style.borderRadius = "8px";
+
+    div.innerHTML = `
+        <strong>${name}</strong><br>
+        ${department}<br>
+        ${designation}
+    `;
+
+    list.appendChild(div);
+
+    document.getElementById("name").value = "";
+    document.getElementById("department").value = "";
+    document.getElementById("designation").value = "";
+}
+
+</script>
+
+</body>
+</html>

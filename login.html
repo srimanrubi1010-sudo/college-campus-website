@@ -1,0 +1,282 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>SRMIST Admin Login</title>
+
+    <style>
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            min-height: 100vh;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            background:
+            linear-gradient(
+                135deg,
+                #42145f,
+                #8d3fa5
+            );
+
+        }
+
+
+        .login-box {
+
+            width: 380px;
+
+            background: white;
+
+            padding: 40px;
+
+            border-radius: 15px;
+
+            box-shadow:
+            0 10px 30px
+            rgba(0,0,0,0.25);
+
+            text-align: center;
+
+        }
+
+
+        .logo {
+
+            width: 80px;
+
+            height: 80px;
+
+            background: #42145f;
+
+            color: white;
+
+            border-radius: 50%;
+
+            display: flex;
+
+            justify-content: center;
+
+            align-items: center;
+
+            margin: 0 auto 20px;
+
+            font-size: 24px;
+
+            font-weight: bold;
+
+        }
+
+
+        h1 {
+
+            color: #42145f;
+
+            margin-bottom: 8px;
+
+        }
+
+
+        .subtitle {
+
+            color: #777;
+
+            margin-bottom: 25px;
+
+        }
+
+
+        input {
+
+            width: 100%;
+
+            padding: 14px;
+
+            margin-bottom: 15px;
+
+            border: 1px solid #ddd;
+
+            border-radius: 8px;
+
+            outline: none;
+
+            font-size: 15px;
+
+        }
+
+
+        input:focus {
+
+            border-color: #8d3fa5;
+
+        }
+
+
+        button {
+
+            width: 100%;
+
+            padding: 14px;
+
+            border: none;
+
+            border-radius: 8px;
+
+            background: #8d3fa5;
+
+            color: white;
+
+            font-size: 16px;
+
+            font-weight: bold;
+
+            cursor: pointer;
+
+        }
+
+
+        button:hover {
+
+            background: #42145f;
+
+        }
+
+
+        #error {
+
+            color: red;
+
+            margin-top: 15px;
+
+            display: none;
+
+        }
+
+
+        @media(max-width:500px) {
+
+            .login-box {
+
+                width: 90%;
+
+                padding: 30px 20px;
+
+            }
+
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+<div class="login-box">
+
+
+    <div class="logo">
+        SRM
+    </div>
+
+
+    <h1>
+        Admin Login
+    </h1>
+
+
+    <p class="subtitle">
+        SRMIST Tiruchirappalli Campus
+    </p>
+
+
+    <input
+        type="text"
+        id="username"
+        placeholder="Username">
+
+
+    <input
+        type="password"
+        id="password"
+        placeholder="Password">
+
+
+    <button onclick="login()">
+        Login
+    </button>
+
+
+    <p id="error">
+        Invalid username or password
+    </p>
+
+
+</div>
+
+
+<script>
+
+function login() {
+
+    let username =
+        document.getElementById("username").value;
+
+    let password =
+        document.getElementById("password").value;
+
+
+    /*
+       Demo Login Details
+
+       Username: admin
+       Password: 12345
+    */
+
+
+    if (
+        username === "admin" &&
+        password === "12345"
+    ) {
+
+        window.location.href = "admin.html";
+
+    }
+
+    else {
+
+        document.getElementById("error")
+            .style.display = "block";
+
+    }
+
+}
+
+</script>
+
+
+</body>
+
+</html>

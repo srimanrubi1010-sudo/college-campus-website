@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>SRMIST Admin Dashboard</title>
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Admin CSS -->
+    <link rel="stylesheet"
+          href="css/admin.css">
+
+</head>
+
+
+<body>
+
+
+<!-- ================= SIDEBAR ================= -->
+
+<aside class="sidebar">
+
+    <div class="logo">
+        <i class="fa-solid fa-graduation-cap"></i>
+        <span>SRMIST</span>
+    </div>
+
+    <p class="admin-text">
+        Admin Panel
+    </p>
+
+
+    <a href="admin.html" class="active">
+        <i class="fa-solid fa-house"></i>
+        Dashboard
+    </a>
+
+
+    <a href="announcements.html">
+        <i class="fa-solid fa-bullhorn"></i>
+        Announcements
+    </a>
+
+
+    <a href="faculty.html">
+        <i class="fa-solid fa-users"></i>
+        Faculty
+    </a>
+
+
+    <a href="courses.html">
+        <i class="fa-solid fa-book-open"></i>
+        Courses
+    </a>
+
+
+    <a href="gallery.html">
+        <i class="fa-solid fa-images"></i>
+        Gallery
+    </a>
+
+
+    <a href="index.html">
+        <i class="fa-solid fa-globe"></i>
+        Website
+    </a>
+
+</aside>
+
+
+
+<!-- ================= MAIN ================= -->
+
+<main class="main">
+
+
+    <!-- TOP BAR -->
+
+    <header class="topbar">
+
+        <div>
+            <h1>Manage Campus Content</h1>
+
+            <p>
+                Welcome to SRMIST Admin Dashboard
+            </p>
+        </div>
+
+
+        <button class="logout-btn"
+                onclick="logout()">
+
+            <i class="fa-solid fa-right-from-bracket"></i>
+
+            Logout
+
+        </button>
+
+    </header>
+
+
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="stats">
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fa-solid fa-user-graduate"></i>
+
+            </div>
+
+            <div>
+
+                <h3>Students</h3>
+
+                <p>10,000+</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fa-solid fa-chalkboard-user"></i>
+
+            </div>
+
+            <div>
+
+                <h3>Faculty</h3>
+
+                <p>300+</p>
+
+            </div>
+
+        </div>
+
+
+
+        <div class="stat-card">
+
+            <div class="stat-icon">
+
+                <i class="fa-solid fa-book"></i>
+
+            </div>
+
+            <div>
+
+                <h3>Courses</h3>
+
+                <p>20+</p>
+
+            </div>
+
+        </div>
+
+
+    </section>
+
+
+
+    <!-- ================= MANAGEMENT CARDS ================= -->
+
+    <section class="management-grid">
+
+
+
+        <!-- ANNOUNCEMENTS -->
+
+        <div class="manage-card">
+
+            <div class="icon">
+
+                <i class="fa-solid fa-bullhorn"></i>
+
+            </div>
+
+            <h2>
+                Announcements
+            </h2>
+
+            <p>
+                Manage campus notices and announcements.
+            </p>
+
+            <a href="announcements.html"
+               class="manage-btn">
+
+                <i class="fa-solid fa-gear"></i>
+
+                Manage
+
+            </a>
+
+        </div>
+
+
+
+        <!-- FACULTY -->
+
+        <div class="manage-card">
+
+            <div class="icon">
+
+                <i class="fa-solid fa-users"></i>
+
+            </div>
+
+            <h2>
+                Faculty
+            </h2>
+
+            <p>
+                Manage faculty information.
+            </p>
+
+            <a href="faculty.html"
+               class="manage-btn">
+
+                <i class="fa-solid fa-gear"></i>
+
+                Manage
+
+            </a>
+
+        </div>
+
+
+
+        <!-- COURSES -->
+
+        <div class="manage-card">
+
+            <div class="icon">
+
+                <i class="fa-solid fa-book-open"></i>
+
+            </div>
+
+            <h2>
+                Courses
+            </h2>
+
+            <p>
+                Manage academic programmes.
+            </p>
+
+            <a href="courses.html"
+               class="manage-btn">
+
+                <i class="fa-solid fa-gear"></i>
+
+                Manage
+
+            </a>
+
+        </div>
+
+
+
+        <!-- GALLERY -->
+
+        <div class="manage-card">
+
+            <div class="icon">
+
+                <i class="fa-solid fa-images"></i>
+
+            </div>
+
+            <h2>
+                Gallery
+            </h2>
+
+            <p>
+                Manage campus photos and gallery.
+            </p>
+
+            <a href="gallery.html"
+               class="manage-btn">
+
+                <i class="fa-solid fa-gear"></i>
+
+                Manage
+
+            </a>
+
+        </div>
+
+
+
+        <!-- WEBSITE -->
+
+        <div class="manage-card">
+
+            <div class="icon">
+
+                <i class="fa-solid fa-globe"></i>
+
+            </div>
+
+            <h2>
+                Website
+            </h2>
+
+            <p>
+                View and manage the campus website.
+            </p>
+
+            <a href="index.html"
+               class="manage-btn">
+
+                <i class="fa-solid fa-eye"></i>
+
+                View Website
+
+            </a>
+
+        </div>
+
+
+    </section>
+
+
+</main>
+
+
+
+<script>
+
+function logout() {
+
+    window.location.href = "login.html";
+
+}
+
+</script>
+
+
+</body>
+
+</html>
